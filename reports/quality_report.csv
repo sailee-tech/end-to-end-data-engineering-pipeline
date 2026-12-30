@@ -1,0 +1,10 @@
+rule,failed_records,status
+missing_transaction_id,1,FAIL
+invalid_transaction_date,1,FAIL
+missing_customer_id,0,PASS
+missing_transaction_type,1,FAIL
+invalid_amount,1,FAIL
+missing_currency,0,PASS
+duplicate_transaction_id,0,PASS
+records_received,10,INFO
+records_curated,6,INFO

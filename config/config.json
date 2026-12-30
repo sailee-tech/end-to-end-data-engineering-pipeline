@@ -1,0 +1,6 @@
+{
+  "input_path": "data/raw/transactions.csv",
+  "curated_path": "data/processed/transactions_curated.csv",
+  "quality_report_path": "reports/quality_report.csv",
+  "database_path": "warehouse.db"
+}
