@@ -145,5 +145,5 @@ This is a local portfolio implementation, not a production banking platform. Pos
 5. Add Parquet output and date partitioning.
 
 ## Author
-**[Your Name]** | Data & Python Engineer | Data Engineering | Analytics | AI  
-GitHub: `https://github.com/[your-github-username]`
+**Sailee Pawaskar** | Data & Python Engineer | Data Engineering | Analytics | AI  
+GitHub: `https://github.com/sailee-tech`
